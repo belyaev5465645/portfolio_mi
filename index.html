@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аналитик данных — макет портфолио</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Onest:wght@400..800&amp;display=swap">
+<style>
+:root{color-scheme:dark;--ink:#edf5f2;--muted:#a9bdb8;--accent:#c4a4ff;--line:#292234;--paper:#000000}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Onest",system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #c4a4ff;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line)}.top{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:750;text-decoration:none}.brand span{background:#32264c;color:var(--accent);padding:7px 10px;border-radius:8px;margin-right:10px}nav{display:flex;gap:26px}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{text-decoration:underline}
+.hero{padding:80px 0 74px;display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center}.label{color:var(--accent);font-size:14px;font-weight:730}.hero h1{font-size:clamp(44px,6vw,82px);letter-spacing:-.065em;line-height:1.02;margin:14px 0 20px}.hero p,.desc{color:var(--muted);max-width:49ch}.hero p{font-size:19px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;padding:11px 18px;font-weight:650;border:1px solid var(--line);border-radius:8px;text-decoration:none}.primary{background:var(--accent);border-color:var(--accent);color:#101917}.primary:hover{background:#d9c4ff}
+figure{margin:0;padding:27px;background:#100d16;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 38px #00000045}.figure-title{font-size:21px;font-weight:750}.figure-note{font-size:14px;color:var(--muted)}.chart{margin:24px 0 16px;display:grid;gap:12px}.row{display:grid;grid-template-columns:35px 1fr 54px;gap:10px;align-items:center;font-size:14px}.track{background:#302743;border-radius:5px;height:20px;overflow:hidden}.bar{height:100%;width:var(--w);border-radius:5px;background:#9874dc}.row:last-child .bar{background:var(--accent)}.fig-foot{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.fig-foot strong{color:var(--ink)}
+.section{padding:38px 0 43px;border-top:1px solid var(--line)}h2{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-.045em;margin:0 0 20px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:#100d16;border:1px solid var(--line);border-radius:13px;padding:24px}.card h3{margin:7px 0 10px;font-size:23px;line-height:1.2}.card p{margin:0 0 14px;color:var(--muted)}summary{cursor:pointer;color:var(--accent);font-weight:650}details p{padding-top:12px;margin:0!important}.bottom{display:grid;grid-template-columns:1fr 1fr;gap:38px}.bottom p{margin:0}footer{padding:18px 0 24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.row strong,.fig-foot strong,.case-tool{font-family:"IBM Plex Mono",monospace;font-weight:600}
+@media(max-width:740px){.wrap{width:calc(100% - 36px)}.hero,.cards,.bottom{grid-template-columns:1fr}.hero{padding:48px 0;gap:30px}.top{align-items:flex-start;flex-direction:column;justify-content:center;padding:15px 0}.brand span{display:none}nav{gap:20px}.row{gap:7px}figure{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#home"><span aria-hidden="true">А</span>Имя Фамилия</a><nav aria-label="Разделы сайта"><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav></div></header>
+<main id="home" class="wrap">
+<section class="hero" aria-labelledby="title">
+<div><div class="label">Имя Фамилия</div><h1 id="title">Аналитик<br>данных</h1><p>Исследую продажи и поведение клиентов, чтобы понять, почему меняются показатели и что стоит проверить дальше.</p><div class="actions"><a class="button primary" href="#projects">Посмотреть проекты</a><a class="button" href="#contact">Контакты</a></div></div>
+<figure><figcaption><div class="figure-title">Выручка по месяцам</div><div class="figure-note">Учебный пример · тыс. ₽</div></figcaption><div class="chart">
+<div class="row"><span>Янв</span><div class="track"><div class="bar" style="--w:82%"></div></div><strong>820</strong></div>
+<div class="row"><span>Фев</span><div class="track"><div class="bar" style="--w:90%"></div></div><strong>900</strong></div>
+<div class="row"><span>Мар</span><div class="track"><div class="bar" style="--w:100%"></div></div><strong>1 000</strong></div>
+<div class="row"><span>Апр</span><div class="track"><div class="bar" style="--w:88%"></div></div><strong>880</strong></div>
+</div><div class="fig-foot"><strong>−12% за апрель.</strong> Разбор причин в первом кейсе.</div></figure>
+</section>
+<section class="section" id="projects"><h2>Проекты</h2><div class="cards">
+<article class="card"><div class="label">Учебный кейс · <span class="case-tool">SQL</span></div><h3>Почему снизилась выручка?</h3><p>Проверил, как изменились число заказов и средний чек.</p><details><summary>Читать разбор</summary><p>В примере средний чек остался на уровне 2 000 ₽, а число заказов упало с 500 до 440. Следующий шаг — выяснить, в каких категориях или каналах заказов стало меньше.</p></details></article>
+<article class="card"><div class="label">Учебный кейс · <span class="case-tool">Python</span></div><h3>Где покупатели бросают заказ?</h3><p>Разобрал путь от корзины до оплаты и нашёл этап, где уходит больше всего пользователей.</p><details><summary>Читать разбор</summary><p>В примере из 1 000 пользователей с товаром в корзине 600 начали оформление и 450 оплатили заказ. Самая большая потеря произошла до оформления. Стоит проверить, когда пользователи видят стоимость доставки.</p></details></article>
+</div></section>
+<div class="section bottom"><section id="about"><h2>Обо мне</h2><p class="desc">Здесь будет пара предложений о твоём опыте, инструментах и задачах, которыми ты хочешь заниматься.</p></section><section id="contact"><h2>Контакты</h2><p class="desc">Здесь будут твои контакты и ссылка на резюме.</p></section></div>
+</main><footer><div class="wrap">Черновик портфолио · демонстрационные данные</div></footer>
+</body></html>

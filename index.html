@@ -3,58 +3,161 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Аналитик данных — макет портфолио</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Onest:wght@400..800&amp;display=swap">
+<title>Юрий Беляев — аналитик для ресторанов и кафе</title>
+<meta name="description" content="Юрий Беляев, аналитик данных. Анализ продаж, среднего чека, себестоимости и прибыли для ресторанов и кафе.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&amp;family=Onest:wght@400..800&amp;display=swap">
 <style>
 :root{color-scheme:dark;--ink:#edf5f2;--muted:#a9bdb8;--accent:#c4a4ff;--line:#292234;--paper:#000000}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Onest",system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #c4a4ff;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line)}.top{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:750;text-decoration:none}.brand span{background:#32264c;color:var(--accent);padding:7px 10px;border-radius:8px;margin-right:10px}nav{display:flex;gap:26px}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{text-decoration:underline}
-.hero{padding:80px 0 74px;display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center}.label{color:var(--accent);font-size:14px;font-weight:730}.hero h1{font-size:clamp(44px,6vw,82px);letter-spacing:-.065em;line-height:1.02;margin:14px 0 20px}.hero p,.desc{color:var(--muted);max-width:49ch}.hero p{font-size:19px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;padding:11px 18px;font-weight:650;border:1px solid var(--line);border-radius:8px;text-decoration:none}.primary{background:var(--accent);border-color:var(--accent);color:#101917}.primary:hover{background:#d9c4ff}
-figure{margin:0;padding:27px;background:#100d16;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 38px #00000045}.figure-title{font-size:21px;font-weight:750}.figure-note{font-size:14px;color:var(--muted)}.chart{margin:24px 0 16px;display:grid;gap:12px}.row{display:grid;grid-template-columns:42px 1fr 54px;gap:10px;align-items:center;font-size:14px}.track{background:#302743;border-radius:5px;height:20px;overflow:hidden}.bar{height:100%;width:var(--w);border-radius:5px;background:#9874dc}.row:last-child .bar{background:var(--accent)}.fig-foot{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.fig-foot strong{color:var(--ink)}
-.section{padding:38px 0 43px;border-top:1px solid var(--line)}h2{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-.045em;margin:0 0 20px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:#100d16;border:1px solid var(--line);border-radius:13px;padding:24px}.card h3{margin:7px 0 10px;font-size:23px;line-height:1.2}.card p{margin:0 0 14px;color:var(--muted)}summary{cursor:pointer;color:var(--accent);font-weight:650}details p{padding-top:12px;margin:0!important}.bottom{display:grid;grid-template-columns:1fr 1fr;gap:38px}.bottom p{margin:0}footer{padding:18px 0 24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.row strong,.fig-foot strong,.case-tool{font-family:"IBM Plex Mono",monospace;font-weight:600}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Onest",system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid #c4a4ff;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line)}.top{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:750;text-decoration:none}.brand span{background:#32264c;color:var(--accent);padding:7px 10px;border-radius:0;margin-right:10px}nav{display:flex;flex-wrap:wrap;gap:26px}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{text-decoration:underline}
+.hero{padding:80px 0 74px;display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center}.label{color:var(--accent);font-size:14px;font-weight:730}.hero h1{font-size:clamp(44px,6vw,82px);letter-spacing:-.065em;line-height:1.02;margin:14px 0 20px}.hero p,.desc{color:var(--muted);max-width:49ch}.hero p{font-size:19px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;padding:11px 18px;font-weight:650;border:1px solid var(--line);border-radius:0;text-decoration:none}.primary{background:var(--accent);border-color:var(--accent);color:#101917}.primary:hover{background:#d9c4ff}
+figure{margin:0;padding:27px;background:#100d16;border:1px solid var(--line);border-radius:0;box-shadow:0 16px 38px #00000045}.figure-title{font-size:21px;font-weight:750}.figure-note{font-size:14px;color:var(--muted)}.chart{margin:24px 0 16px;display:grid;gap:12px}.row{display:grid;grid-template-columns:42px 1fr 54px;gap:10px;align-items:center;font-size:14px}.track{background:#302743;border-radius:0;height:20px;overflow:hidden}.bar{height:100%;width:var(--w);border-radius:0;background:#9874dc}.row:last-child .bar{background:var(--accent)}.fig-foot{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.fig-foot strong{color:var(--ink)}
+.section{padding:38px 0 43px;border-top:1px solid var(--line)}h2{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-.045em;margin:0 0 20px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:#100d16;border:1px solid var(--line);border-radius:0;padding:24px}.card h3{margin:7px 0 10px;font-size:23px;line-height:1.2}.card p{margin:0;color:var(--muted)}.bottom{display:grid;grid-template-columns:1fr 1fr;gap:38px}.bottom p{margin:0}#about p+p{margin-top:12px}#about strong{color:var(--ink)}footer{padding:18px 0 24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.numeric, .case-metrics td, .contact-info .contact-link {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+}
 @media(max-width:740px){.wrap{width:calc(100% - 36px)}.hero,.cards,.bottom{grid-template-columns:1fr}.hero{padding:48px 0;gap:30px}.top{align-items:flex-start;flex-direction:column;justify-content:center;padding:15px 0}.brand span{display:none}nav{gap:20px}.row{gap:7px}figure{padding:19px}}
 
-.case-table{margin-top:16px;overflow-x:auto}.case-table table{border-collapse:collapse;width:100%;font-size:14px}.case-table caption{text-align:left;color:var(--muted);padding-bottom:6px}.case-table th,.case-table td{border-bottom:1px solid var(--line);padding:7px 5px;text-align:right}.case-table th:first-child{text-align:left}.case-table td{white-space:nowrap;font-family:"IBM Plex Mono",monospace}
+
+.case-label { margin: 0 0 8px; }
+.case-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+.case-metrics { width: 100%; border-collapse: collapse; font-size: 15px; }
+.case-metrics th, .case-metrics td {
+  padding: 8px 0 8px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+.case-metrics th:first-child { padding-left: 0; text-align: left; }
+.case-metrics thead { color: var(--muted); }
+.case-metrics td { white-space: nowrap; }
+.case-metrics tr:last-child td, .case-metrics tr:last-child th { border-bottom: 0; }
+.case-card p + p { margin-top: 12px; }
+.case-card strong { color: var(--ink); }
+@media (max-width: 740px) {
+  .case-card { grid-template-columns: 1fr; gap: 18px; padding: 18px; }
+}
+
+.card, .hero figure {
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+@media (hover: hover) {
+  .card:hover, .hero figure:hover {
+    transform: translateY(-4px);
+    background-color: #1b1427;
+    border-color: #715396;
+    box-shadow: 0 12px 30px #a77aff26;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .hero figure { transition: none; }
+  .card:hover, .hero figure:hover { transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+.contact-info {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  font-style: normal;
+}
+.contact-info .contact-link { color: var(--accent); overflow-wrap: anywhere; }
+.contact-info p { color: var(--muted); }
 </style>
 </head>
 <body>
-<header><div class="wrap top"><a class="brand" href="#home"><span aria-hidden="true">Ю</span>Юрий Беляев</a><nav aria-label="Разделы сайта"><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav></div></header>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#home"><span aria-hidden="true">Ю</span>Юрий Беляев</a>
+    <nav aria-label="Разделы сайта">
+      <a href="#projects">Услуги</a>
+      <a href="#case">Кейс</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
 <main id="home" class="wrap">
-<section class="hero" aria-labelledby="title">
-<div><div class="label">Юрий Беляев</div><h1 id="title">Аналитик<br>данных</h1><p><strong>Выручка растёт. Почему прибыль падает?</strong><br>Разбираю продажи, скидки и затраты, чтобы понять, что съедает прибыль и на что бизнес может повлиять.</p><div class="actions"><a class="button primary" href="#projects">Посмотреть проекты</a><a class="button" href="#contact">Контакты</a></div></div>
-<figure>
-<figcaption><div class="figure-title">Выручка Superstore</div><div class="figure-note">IV квартал · тыс. долларов</div></figcaption>
-<div class="chart">
-<div class="row"><span>2016</span><div class="track" aria-hidden="true"><div class="bar" style="--w:84.3%"></div></div><strong>236,1</strong></div>
-<div class="row"><span>2017</span><div class="track" aria-hidden="true"><div class="bar" style="--w:100%"></div></div><strong>280,1</strong></div>
-</div>
-<div class="fig-foot">Выручка <strong>+18,6%</strong>, прибыль <strong>−28,0%</strong>. <a href="#superstore">Кейс Superstore</a></div>
-</figure>
-</section>
-<section class="section" id="projects"><h2>Проекты</h2><div class="cards">
-<article class="card" id="superstore">
-<div class="label">Учебный кейс · <span class="case-tool">Python</span></div>
-<h3>Выручка растёт. Почему прибыль падает?</h3>
-<p>За год число заказов выросло на 36,2%, но средний чек снизился на 12,9%. Прибыль упала на 28,0%. Самый большой вклад в её снижение внесли папки-регистраторы (Binders).</p>
-<details>
-<summary>Читать разбор</summary>
-<p>Сравнил IV квартал 2016 года с IV кварталом 2017 года. Сложил продажи и прибыль по товарным позициям, а заказы посчитал по уникальным идентификаторам.</p>
-<div class="case-table"><table>
-<caption>Показатели Superstore за IV квартал</caption>
-<thead><tr><th scope="col">Показатель</th><th scope="col">2016</th><th scope="col">2017</th></tr></thead>
-<tbody>
-<tr><th scope="row">Выручка, $</th><td>236 099</td><td>280 054</td></tr>
-<tr><th scope="row">Прибыль, $</th><td>38 140</td><td>27 449</td></tr>
-<tr><th scope="row">Заказы</th><td>464</td><td>632</td></tr>
-<tr><th scope="row">Средний чек, $</th><td>508,83</td><td>443,12</td></tr>
-<tr><th scope="row">Рентабельность продаж</th><td>16,2%</td><td>9,8%</td></tr>
-</tbody>
-</table></div>
-<p>Прибыль по Binders снизилась на $12 688 при общем снижении на $10 691. Другие подкатегории частично компенсировали падение. Следующий шаг — проверить, как внутри Binders изменились скидки и ассортимент. Вклад скидок пока остаётся гипотезой.</p>
-</details>
-</article>
-<article class="card"><div class="label">Демонстрационный пример</div><h3>Где покупатели бросают заказ?</h3><p>Разобрал путь от корзины до оплаты и нашёл этап, где уходит больше всего пользователей.</p><details><summary>Читать разбор</summary><p>В примере из 1 000 пользователей с товаром в корзине 600 начали оформление и 450 оплатили заказ. Самая большая потеря произошла до оформления. Стоит проверить, когда пользователи видят стоимость доставки.</p></details></article>
-</div></section>
-<div class="section bottom"><section id="about"><h2>Обо мне</h2><p class="desc">Здесь будет пара предложений о твоём опыте, инструментах и задачах, которыми ты хочешь заниматься.</p></section><section id="contact"><h2>Контакты</h2><p class="desc">Здесь будут твои контакты и ссылка на резюме.</p></section></div>
-</main><footer><div class="wrap">Юрий Беляев · Портфолио</div></footer>
-</body></html>
+  <section class="hero" aria-labelledby="title">
+    <div>
+      <div class="label">Юрий Беляев</div>
+      <h1 id="title">Аналитик<br>данных</h1>
+      <p><strong>Выручка растёт. Почему прибыль падает?</strong><br>Разбираю продажи, меню и расходы ресторанов и кафе, чтобы понять, где теряется прибыль.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Чем могу помочь</a>
+        <a class="button" href="#contact">Контакты</a>
+      </div>
+    </div>
+    <figure>
+      <figcaption>
+        <div class="figure-title">Выручка ресторана</div>
+        <div class="figure-note">Ноябрь · млн ₽ · условные данные</div>
+      </figcaption>
+      <div class="chart">
+        <div class="row"><span class="numeric">2025</span><div class="track" aria-hidden="true"><div class="bar" style="--w:88.9%"></div></div><strong class="numeric">4,8</strong></div>
+        <div class="row"><span class="numeric">2026</span><div class="track" aria-hidden="true"><div class="bar" style="--w:100%"></div></div><strong class="numeric">5,4</strong></div>
+      </div>
+      <div class="fig-foot">
+        <div>Выручка выросла на <strong class="numeric">12,5%</strong>.</div>
+        <div>Прибыль снизилась на <strong class="numeric">20%</strong> — с <span class="numeric">600</span> до <span class="numeric">480</span> тыс. ₽.</div>
+      </div>
+    </figure>
+  </section>
+  <section class="section" id="projects">
+    <h2>Чем могу помочь</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Продажи и средний чек</h3>
+        <p>Сравниваю выручку, количество заказов и средний чек в зале, на доставке и на самовывозе.</p>
+      </article>
+      <article class="card">
+        <h3>Прибыль и себестоимость</h3>
+        <p>Проверяю себестоимость блюд, скидки и списания, чтобы понять, где у ресторана снижается маржа.</p>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="case" aria-labelledby="case-title">
+    <p class="label case-label">Кейс · Ноябрь <span class="numeric">2026</span> · Вымышленные данные</p>
+    <h2 id="case-title">Выручка ниже плана, прибыль выше</h2>
+    <div class="card case-card">
+      <table class="case-metrics" aria-label="План и факт по ресторану">
+        <thead>
+          <tr><th scope="col">Показатель</th><th scope="col">План</th><th scope="col">Факт</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Выручка, млн ₽</th><td>5,60</td><td>5,40</td></tr>
+          <tr><th scope="row">Заказы</th><td>4 000</td><td>3 600</td></tr>
+          <tr><th scope="row">Средний чек, ₽</th><td>1 400</td><td>1 500</td></tr>
+          <tr><th scope="row">Прибыль, тыс. ₽</th><td>450</td><td>480</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p>Заказов было на <span class="numeric">10%</span> меньше плана. Более высокий средний чек частично компенсировал недобор, а доля более маржинальных блюд в выручке выросла с <span class="numeric">20%</span> до <span class="numeric">26,7%</span>.</p>
+        <p>При тех же постоянных расходах ресторан получил <strong>на <span class="numeric">30 000</span> ₽ больше прибыли, чем планировал</strong>.</p>
+      </div>
+    </div>
+  </section>
+  <div class="section bottom">
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p class="desc"><strong>На самом популярном блюде в меню ресторан может терять деньги.</strong></p>
+      <p class="desc">Я Юрий Беляев, аналитик данных. Сопоставляю продажи, себестоимость, скидки и списания, чтобы показать, какие блюда приносят прибыль и где она теряется. По итогам разбора вы сможете решить, какие позиции продвигать, где пересмотреть цену и какие акции пора пересчитать.</p>
+    </section>
+    <section id="contact">
+      <h2>Контакты</h2>
+      <address class="contact-info">
+        <a class="contact-link" href="tel:+79112800990">+7 (911) 280-09-90</a>
+        <a class="contact-link" href="mailto:belaev.y22@gmail.com">belaev.y22@gmail.com</a>
+        <a class="button" href="https://t.me/+79112800990">Написать в Telegram</a>
+        <p>В MAX меня можно найти по этому номеру.</p>
+      </address>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">Юрий Беляев · От чека до прибыли</div></footer>
+</body>
+</html>
